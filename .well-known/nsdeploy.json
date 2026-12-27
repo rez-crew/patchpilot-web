@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "patchpilot",
+      "front_man": "patchpilot_triage",
+      "aliases": [
+        "patchpilot",
+        "patchpilot_triage"
+      ],
+      "url": "patchpilot"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

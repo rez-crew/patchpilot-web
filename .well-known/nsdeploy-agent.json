@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "patchpilot",
+  "front_man": "patchpilot_triage",
+  "available": false,
+  "reason": "This is a static bundle; a public MCP facade requires an application host."
+}
